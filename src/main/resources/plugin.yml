@@ -1,0 +1,4 @@
+name: PDC helper
+version: '1.0-SNAPSHOT'
+main: me.Pro2021CA.pDCHelper.PDCHelper
+api-version: '1.21'
